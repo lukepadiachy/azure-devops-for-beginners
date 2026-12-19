@@ -465,6 +465,12 @@ At this point you might think BRO ? What even ? thats okay its an API project, t
 
 ![image](https://github.com/user-attachments/assets/2b95b180-6c99-4fc2-ad23-cb12cf019e36)
 
+## Which run reached production?
+
+A response from `/weatherforecast` tells you the API is up. To see which run deployed it, open **Pipelines > Environments > production > Deployments**. Find the latest successful deployment from this pipeline and open its run. Compare its run number with the one you just tested. You can do this with an existing deployment.
+
+If your team uses [Worre](https://worre.dev/), select this pipeline and the `production` environment in your workspace. Check the build shown in the production cell against the run you found in Azure DevOps.
+
 
 
 
